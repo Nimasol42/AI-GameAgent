@@ -1,0 +1,32 @@
+{
+    "metadata": {
+        "board_size": 3,
+        "game_mode": "human-agent",
+        "player_x_type": "human",
+        "player_o_type": "your_agent",
+        "winner": "X"
+    },
+    "moves": [
+        {
+            "player": "X",
+            "src_r": 2,
+            "src_c": 0,
+            "tgt_r": 0,
+            "tgt_c": 0
+        },
+        {
+            "player": "X",
+            "src_r": 2,
+            "src_c": 0,
+            "tgt_r": 0,
+            "tgt_c": 0
+        },
+        {
+            "player": "X",
+            "src_r": 2,
+            "src_c": 0,
+            "tgt_r": 0,
+            "tgt_c": 0
+        }
+    ]
+}
