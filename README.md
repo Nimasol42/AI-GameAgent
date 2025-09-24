@@ -14,9 +14,3 @@ It uses **adversarial search algorithms** to make optimal decisions under compet
 - Configurable depth limit for search
 - Detailed analysis and report included
 
-## How to Run
-1. Create a virtual environment:
-   ```bash
-   python -m venv venv
-   source venv/bin/activate   # On Linux/Mac
-   venv\Scripts\activate      # On Windows
